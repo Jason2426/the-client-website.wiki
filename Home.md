@@ -1,4 +1,4 @@
-Welkom bij mijn Wiki voor dit project! Hier beschrijf ik hoe ik de DLC heb doorlopen.
+Welkom bij mijn Wiki voor dit project! Hier beschrijf ik hoe ik de DLC 🌀 heb doorlopen.
 
 [1. Analyseren](https://github.com/Jason2426/the-client-website/wiki/1.-Analyseren%F0%9F%95%B5%F0%9F%8F%BB)
 
