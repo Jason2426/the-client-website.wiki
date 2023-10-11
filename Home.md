@@ -8,3 +8,5 @@ Welkom bij mijn Wiki voor dit project! Hier beschrijf ik hoe ik de DLC heb doorl
 
 [4. Integreren](https://github.com/Jason2426/the-client-website/wiki/4.-Integreren-%E2%9C%88%EF%B8%8F)
 
+[5. Testen ](https://github.com/Jason2426/the-client-website/wiki/5.-Testen-%E2%9C%85)
+
