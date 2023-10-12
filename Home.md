@@ -11,3 +11,5 @@ Welkom bij mijn Wiki voor dit project. Hier beschrijf ik hoe ik de DLC 🌀 heb 
 
 [5. Testen ](https://github.com/Jason2426/the-client-website/wiki/5.-Testen-%E2%9C%85)
 
+[Review Opdrachtgever](https://github.com/Jason2426/the-client-website/wiki/Review-Opdrachtgever)
+
