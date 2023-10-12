@@ -2,7 +2,7 @@
 
 Op donderdag 12 Oktober hebben we met ons groepje in teams een call gehad met de opdrachtgever van CrossMarx Michel. 
 
-Iedereen van ons groepje heeft zijn werk kort kunnen laten zien tijdens de call en we hebben daarin niet superveel feedback gekregen. 
+Iedereen van ons groepje heeft zijn werk kort kunnen laten zien aan de opdrachtgever tijdens de call en het was ook leuk om elkaars werk te kunnen zien maar de resultaten verschilden wel erg veel van elkaar. Waarschijnlijk omdat de opdracht nog niet 100% helder is voor ons allemaal.
 
 ### Feedback Opdrachtgever
 
