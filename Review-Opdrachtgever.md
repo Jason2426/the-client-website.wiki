@@ -17,3 +17,12 @@ Iedereen van ons groepje heeft zijn werk kort kunnen laten zien tijdens de call 
 Over het algemeen hebben we wel wat aan de feedback gehad, we hebben nu een iets beter idee van wat het bedrijf wilt als eindproduct. 
 
 
+### Feedback naar mezelf.
+
+- Eerst designs laten zien voor goedkeuring en dan pas beginnen met het realiseren van de code
+
+-  Meer contact houden met de opdrachtgever en specifieke vragen stellen aan de opdrachtgever
+
+
+
+
