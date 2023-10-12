@@ -8,8 +8,12 @@ Iedereen van ons groepje heeft zijn werk kort kunnen laten zien tijdens de call 
 
 - Het belangrijkste doel voor nu is dat een bedrijf een overzicht krijgt van hoe ze ervoor staan met handprint/footprint. 
 
-- Later pas doelen stellen en progressie als bedrijf laten zien (wat ik nu ongv heb). 
+- Voor nu nog geen doelen en progressie bij bedrijven in he design (waarschijnlijk later). 
 
 - Stakeholders moeten betrokken worden in het design
 
-- 
+- Site voor een bedrijf niet meerdere 
+
+Over het algemeen hebben we wel wat aan de feedback gehad, we hebben nu een iets beter idee van wat het bedrijf wilt als eindproduct. 
+
+
