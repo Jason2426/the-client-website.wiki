@@ -8,8 +8,13 @@ Ik wil graag mijn oude design verbeteren met mijn nieuwe ideeen en ook met nieuw
 
 * 2 Paginas : Home en de pagina die je krijgt te zien voordat je de calculator gaat gebruiken.
 
-### **Doelen** 🥇 
+## **Doelen** 🥇 
+
+**Design 🎨**
 * De site van het vorige project verbeteren kwa design met mijn nieuwe ideeen
+* De style guide toepassen op het design 
+
+**Bouwen 🏗️**
 * Custom properties toepassen op de website 
 * De site mobile first maken en daarna pas desktop 
 * Simpele javascript code gebruiken voor een of meerdere interacties
