@@ -6,6 +6,8 @@ Omdat ik van 16 November t/m 1 December op vakantie 🌴 ben geweest heb ik flin
 
 Ik wil graag mijn oude design verbeteren met mijn nieuwe ideeen en ook met nieuwe geleerde technieken zoals custom properties en eventueel javascript. Ik zal beginnen met het maken van de mobiele versie voor de website omdat dit je laat zien wat mogelijk is en echt belangrijk is op de website. Mobile first zorgt er dus voor dat het een simpeler product word wat de user experience kan bevoordelen. 
 
+* 2 Paginas : Home en de pagina die je krijgt te zien voordat je de calculator gaat gebruiken.
+
 ### **Doelen** 🥇 
 * De site van het vorige project verbeteren kwa design met mijn nieuwe ideeen
 * Custom properties toepassen op de website 
