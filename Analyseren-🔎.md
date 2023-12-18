@@ -2,9 +2,9 @@
 
 Omdat ik van 16 November t/m 1 December op vakantie 🌴 ben geweest heb ik flink wat gemist en minder HTML&CSS kunnen schrijven als mijn medestudenten. Ik wil graag door dit project te maken wat achterstand inhalen voor mezelf en bewijzen dat ik wel degelijk HTML&CSS kan schrijven en ook voor mobile want dat had ik tot dusver nog niet gedaan. 
 
-## Wat ik wil gaan maken 
+## Wat ik wil gaan maken 🏗️ 
 
-Ik wil graag mijn oude design verbeteren met mijn nieuwe ideeen en ook met nieuwe geleerde technieken zoals custom properties en eventueel javascript. Ik zal beginnen met het maken van de mobiele versie voor de website omdat dit je laat zien wat mogelijk en echt belangrijk is op de website.
+Ik wil graag mijn oude design verbeteren met mijn nieuwe ideeen en ook met nieuwe geleerde technieken zoals custom properties en eventueel javascript. Ik zal beginnen met het maken van de mobiele versie voor de website omdat dit je laat zien wat mogelijk is en echt belangrijk is op de website. Mobile first zorgt er dus voor dat het een simpeler product word wat de user experience kan bevoordelen. 
 
 ### **Doelen** 🥇 
 * De site van het vorige project verbeteren kwa design met mijn nieuwe ideeen
