@@ -12,4 +12,5 @@ Ik wil graag mijn oude design verbeteren met mijn nieuwe ideeen en ook met nieuw
 * De site van het vorige project verbeteren kwa design met mijn nieuwe ideeen
 * Custom properties toepassen op de website 
 * De site mobile first maken en daarna pas desktop 
+* Simpele javascript code gebruiken voor een of meerdere interacties
 
