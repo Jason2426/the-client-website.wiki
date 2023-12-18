@@ -3,7 +3,7 @@
 # Inhoud
 
 ### [Analyse 🕵️](https://github.com/Jason2426/the-client-website/wiki/Analyseren-%F0%9F%94%8E)
-### 
+### [Ontwerpen 🎨](https://github.com/Jason2426/the-client-website/wiki/Ontwerpen-%F0%9F%8E%A8)
 ###
 ###
 
