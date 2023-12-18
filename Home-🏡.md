@@ -1,5 +1,5 @@
 ## Welkom bij mijn Wiki voor dit project 🌀
-> Hieronder staan de delen van de DLC op volgorde en kun je lezen hoe ik alles heb aangepakt. 
+> Hieronder staan de onderdelen van de DLC die heb doorlopen en kun je er meer over lezen. Bijvoorbeeld hoe ik tot mijn ontwerp ben gekomen en hoe ik het heb gerealiseerd met HTML, CSS en Javascript. 
 # Inhoud
 
 ### [Analyse 🕵️](https://github.com/Jason2426/the-client-website/wiki/Analyseren-%F0%9F%94%8E)
