@@ -15,7 +15,7 @@ Ik wil graag mijn oude design verbeteren met mijn nieuwe ideeen en ook met nieuw
 * De style guide toepassen op het design 
 
 **Bouwen 🏗️**
-* Custom properties toepassen op de website 
 * De site mobile first maken en daarna pas desktop 
+* Custom properties toepassen op de website 
 * Simpele javascript code gebruiken voor een of meerdere interacties
 
