@@ -7,7 +7,7 @@
 
 ## Begin 🔰 
 Ik ben begonnen met het schrijven van de HTML elementen voor de homepage die op de pagina zouden gaan komen. 
-
+> HTML First is a set of principles that aims to make building web software easier, faster, more inclusive, and more maintainable
 ``` html 
 <body>
     <header>
