@@ -1,3 +1,10 @@
+## Inhoud 📝 
+1. Begin 
+2. Custom properties 
+3. Font inladen 
+4. Header styling
+5. Main styling
+
 ## Begin 🔰 
 Ik ben begonnen met het schrijven van de HTML elementen voor de homepage die op de pagina zouden gaan komen. 
 
@@ -31,10 +38,11 @@ Ik ben begonnen met het schrijven van de HTML elementen voor de homepage die op 
 </body>
 
 ```
-
+## Custom properties 
 Na de HTML geschreven te hebben ben ik begonnen met het toevoegen van custom properties volgends de styleguide. 
+> Custom properties allow a value to be defined in one place, then referenced in multiple other places so that it's easier to work with. Another benefit is readability and semantics.
 
-``` 
+``` css
 
 :root {
   /* Colors */
